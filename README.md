@@ -1,8 +1,5 @@
 # (PharmaSys) - Modern Pharmacy Management System
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Flask](https://img.shields.io/badge/Flask-2.0+-green.svg)](https://flask.palletsprojects.com/)
-[![Firebase](https://img.shields.io/badge/Firebase-Firestore-orange.svg)](https://firebase.google.com/)
 
 ## 🚀 Project Overview
 
@@ -33,7 +30,7 @@ KicksUp (PharmaSys) is a comprehensive pharmacy management system built with Fla
 ### Prerequisites
 - Python 3.7 or higher
 - Firebase project (optional, for production use)
-- Git
+- Git![alt text](image.png)
 
 ### Local Development Setup
 
